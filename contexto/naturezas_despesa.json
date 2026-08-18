@@ -1,0 +1,714 @@
+[
+  {
+    "codigo": "1 milhão",
+    "nome": "DGAI CHINA"
+  },
+  {
+    "codigo": "1010101",
+    "nome": "SALÁRIOS, VENCIMENTOS E VANTAGENS FIXAS"
+  },
+  {
+    "codigo": "1010104",
+    "nome": "FÉRIAS"
+  },
+  {
+    "codigo": "1010105",
+    "nome": "13º SALÁRIO"
+  },
+  {
+    "codigo": "1010106",
+    "nome": "RESCISÕES TRABALHISTAS"
+  },
+  {
+    "codigo": "1010108",
+    "nome": "ESTAGIÁRIOS"
+  },
+  {
+    "codigo": "1010116",
+    "nome": "ABONO NATALINO"
+  },
+  {
+    "codigo": "1010201",
+    "nome": "INSS"
+  },
+  {
+    "codigo": "1010202",
+    "nome": "FGTS"
+  },
+  {
+    "codigo": "1010203",
+    "nome": "FUNAFIN"
+  },
+  {
+    "codigo": "1010210",
+    "nome": "SASSEPE"
+  },
+  {
+    "codigo": "1010301",
+    "nome": "VALE REFEIÇÃO E ALIMENTAÇÃO"
+  },
+  {
+    "codigo": "1010302",
+    "nome": "VALE TRANSPORTE"
+  },
+  {
+    "codigo": "1010303",
+    "nome": "ASSISTÊNCIA MÉDICA"
+  },
+  {
+    "codigo": "1010306",
+    "nome": "AUXÍLIO FUNERAL"
+  },
+  {
+    "codigo": "1010307",
+    "nome": "SEGURO DE VIDA"
+  },
+  {
+    "codigo": "1010308",
+    "nome": "AUXÍLIOS DIVERSOS"
+  },
+  {
+    "codigo": "1010309",
+    "nome": "PENSÃO ALIMENTÍCIA"
+  },
+  {
+    "codigo": "1010501",
+    "nome": "CONSIGNADOS"
+  },
+  {
+    "codigo": "1020103",
+    "nome": "TRANSF.A INSTIT.PRIVADAS SEM FINS LUCRAT"
+  },
+  {
+    "codigo": "1020104",
+    "nome": "TRANSF. A INSTIT. PARA PATROCÍNIO"
+  },
+  {
+    "codigo": "1020201",
+    "nome": "DIÁRIAS DENTRO DO ESTADO"
+  },
+  {
+    "codigo": "1020202",
+    "nome": "DIÁRIAS FORA DO ESTADO"
+  },
+  {
+    "codigo": "1020304",
+    "nome": "TÁXI"
+  },
+  {
+    "codigo": "1020307",
+    "nome": "DIÁRIAS NO EXTERIOR"
+  },
+  {
+    "codigo": "1020402",
+    "nome": "PASSAGENS PARA FORA DO ESTADO"
+  },
+  {
+    "codigo": "1020403",
+    "nome": "PASSAGENS PARA EXTERIOR"
+  },
+  {
+    "codigo": "1020404",
+    "nome": "ENGENHARIA"
+  },
+  {
+    "codigo": "1020502",
+    "nome": "ADEQ. INFRA. P/ IMPLANT EMPREEND INDUST."
+  },
+  {
+    "codigo": "1020601",
+    "nome": "IMPLANTAÇÃO DE LOTEAMENTOS INDUSTRIAIS"
+  },
+  {
+    "codigo": "1020603",
+    "nome": "ENGENHARIA"
+  },
+  {
+    "codigo": "1020605",
+    "nome": "MERCADORIA LOJA DE BEBIDAS"
+  },
+  {
+    "codigo": "1020701",
+    "nome": "ENERGIA PARA REVENDA"
+  },
+  {
+    "codigo": "1030109",
+    "nome": "SERVIÇO E LOCAÇÃO PARA MONTAGEM DE ESTRU"
+  },
+  {
+    "codigo": "1030110",
+    "nome": "SERVIÇO DE SINALIZAÇÃO DO EVENTO"
+  },
+  {
+    "codigo": "1030111",
+    "nome": "SERVIÇO DE BUFFET PARA O EVENTO"
+  },
+  {
+    "codigo": "1030113",
+    "nome": "SERVIÇO DE MÃO DE OBRA PARA O EVENTO"
+  },
+  {
+    "codigo": "1030114",
+    "nome": "SERVIÇO DE TELEFONIA E INTERNET PARA O E"
+  },
+  {
+    "codigo": "1030115",
+    "nome": "SERVIÇOS MÉDICOS DE EMERGÊNCIA E BOMBEIR"
+  },
+  {
+    "codigo": "1030116",
+    "nome": "SEGURO PARA O EVENTO"
+  },
+  {
+    "codigo": "1030118",
+    "nome": "SERVIÇO DE INSTALAÇÃO ELÉTRICA DO EVENTO"
+  },
+  {
+    "codigo": "1030119",
+    "nome": "MATERIAIS GRÁFICOS PARA O EVENTO"
+  },
+  {
+    "codigo": "1030121",
+    "nome": "MATERIAIS DE COPA E COZINHA PARA O EVENT"
+  },
+  {
+    "codigo": "1030122",
+    "nome": "PREMIAÇÃO PARA ARTESÃOS NO EVENTO"
+  },
+  {
+    "codigo": "1030124",
+    "nome": "OFICINEIROS NO EVENTO"
+  },
+  {
+    "codigo": "1030126",
+    "nome": "LOCAÇÃO DE VEICULOS PARA EVENTO"
+  },
+  {
+    "codigo": "1030127",
+    "nome": "LOCAÇÃO DE MÁQUINAS E EQUIPAMENTOS PARA"
+  },
+  {
+    "codigo": "1030129",
+    "nome": "SERVIÇO DE ACESSIBILIDADE COMUNICACIONAL"
+  },
+  {
+    "codigo": "1030131",
+    "nome": "SERVIÇO ASSESSORIA DE IMPRENSA"
+  },
+  {
+    "codigo": "1030132",
+    "nome": "SERVIÇO PARA RÁDIO FENEARTE"
+  },
+  {
+    "codigo": "1030133",
+    "nome": "PROJETO ARQUITETURA/DECORAÇÃO/LAYOUT/CEN"
+  },
+  {
+    "codigo": "1030134",
+    "nome": "SERVIÇO DE PROJETO DE INCÊNDIO"
+  },
+  {
+    "codigo": "1030137",
+    "nome": "SERVIÇO DE FORNECIMENTO DE ALIMENTAÇÃO"
+  },
+  {
+    "codigo": "1030141",
+    "nome": "CONSULTORIA PRAÇA DE ALIMENTAÇÃO"
+  },
+  {
+    "codigo": "1030147",
+    "nome": "MATERIAIS ELÉTRICOS PARA EVENTO"
+  },
+  {
+    "codigo": "1030148",
+    "nome": "COMPRA DE MATERIAL PARA MONTAGEM DE EVEN"
+  },
+  {
+    "codigo": "1030149",
+    "nome": "SERVIÇO DE AUDIVO, VIDEO E FOTO"
+  },
+  {
+    "codigo": "1030150",
+    "nome": "SERVIÇO DE CONSULTORIA DE PRATICAS SUSTE"
+  },
+  {
+    "codigo": "1030151",
+    "nome": "MATERIAL DE LIMPEZA"
+  },
+  {
+    "codigo": "1030152",
+    "nome": "ALIMENTAÇÃO PARA O EVENTO"
+  },
+  {
+    "codigo": "1040101",
+    "nome": "SERVIÇO DE CONSULTORIA CURADORIA"
+  },
+  {
+    "codigo": "1040102",
+    "nome": "SERVIÇO DE SONORIZAÇÃO"
+  },
+  {
+    "codigo": "1040202",
+    "nome": "CURSOS E TREINAMENTOS PF"
+  },
+  {
+    "codigo": "1040203",
+    "nome": "LIMPEZA E CONSERVAÇÃO PF"
+  },
+  {
+    "codigo": "1040300",
+    "nome": "SERVIÇO PRESTADO PJ"
+  },
+  {
+    "codigo": "1040301",
+    "nome": "SERVIÇOS TÉNICOS PROFISSIONAIS"
+  },
+  {
+    "codigo": "1040303",
+    "nome": "AUDITORIA EXTERNA"
+  },
+  {
+    "codigo": "1040305",
+    "nome": "APOIO ADMINISTRATIVO, TÉCNICO E OPERACIO"
+  },
+  {
+    "codigo": "1040306",
+    "nome": "SERVIÇO DE AUDIO, VIDEO E FOTO"
+  },
+  {
+    "codigo": "1040309",
+    "nome": "SERVIÇOS PF"
+  },
+  {
+    "codigo": "1040310",
+    "nome": "CURSOS E TREINAMENTOS PF"
+  },
+  {
+    "codigo": "1040316",
+    "nome": "SERVIÇOS DE TELEPROCESSAMENTO"
+  },
+  {
+    "codigo": "1040319",
+    "nome": "VIGILANCIA OSTENSIVA"
+  },
+  {
+    "codigo": "1040320",
+    "nome": "CURSO E TREINAMENTO PJ"
+  },
+  {
+    "codigo": "1040321",
+    "nome": "LIMPEZA E CONSERVAÇÃO"
+  },
+  {
+    "codigo": "1040322",
+    "nome": "BUFFET"
+  },
+  {
+    "codigo": "1040323",
+    "nome": "DESENVOLVIMENTO DE SOFTWARE"
+  },
+  {
+    "codigo": "1040324",
+    "nome": "REPARO E MANUTENÇÃO DE BENS IMÓVEIS"
+  },
+  {
+    "codigo": "1040325",
+    "nome": "REPARO E MANUTENÇÃO DE MÁQUINAS E EQUIPA"
+  },
+  {
+    "codigo": "1040326",
+    "nome": "REPARO E MANUTENÇÃO DE VEÍCULOS"
+  },
+  {
+    "codigo": "1040327",
+    "nome": "REPARO E MANUTENÇÃO DE BENS MÓVEIS"
+  },
+  {
+    "codigo": "1040328",
+    "nome": "PROCESSAMENTO DE DADOS"
+  },
+  {
+    "codigo": "1040329",
+    "nome": "SERVIÇOS GRÁFICOS E DE ENCADERNAÇÃO"
+  },
+  {
+    "codigo": "1040330",
+    "nome": "CARTÓRIO"
+  },
+  {
+    "codigo": "1040331",
+    "nome": "DEDETIZAÇÃO/TRATAMENTO RESÍDUOS E AFINS"
+  },
+  {
+    "codigo": "1040332",
+    "nome": "CURSOS E TREINAMENTOS PJ"
+  },
+  {
+    "codigo": "1040333",
+    "nome": "SERVIÇOS JURÍDICOS"
+  },
+  {
+    "codigo": "1040334",
+    "nome": "BUFFET"
+  },
+  {
+    "codigo": "1040335",
+    "nome": "DESENVOLVIMENTO DE SOFTWARE"
+  },
+  {
+    "codigo": "1040336",
+    "nome": "ASSESSORIA CONTÁBIL"
+  },
+  {
+    "codigo": "1040338",
+    "nome": "GINÁSTICA LABORAL"
+  },
+  {
+    "codigo": "1040340",
+    "nome": "PUBLICIDADE E PROPAGANDA (DIVULGAÇÃO OFI"
+  },
+  {
+    "codigo": "1040343",
+    "nome": "CONSULTORIA ADMINISTRATIVA"
+  },
+  {
+    "codigo": "1040344",
+    "nome": "EXAMES MÉDICOS PERIÓDICOS"
+  },
+  {
+    "codigo": "1040345",
+    "nome": "VIGILANCIA ELETRÔNICA E MONITORADA"
+  },
+  {
+    "codigo": "1040348",
+    "nome": "SERVIÇOS DE IMPRESSÃO E REPROGRAFIA"
+  },
+  {
+    "codigo": "1040350",
+    "nome": "PALESTRANTE"
+  },
+  {
+    "codigo": "1040351",
+    "nome": "SERVIÇOS DE DESIGN"
+  },
+  {
+    "codigo": "1040401",
+    "nome": "SERVIÇOS INSTALAÇÃO DE EQUIPAMENTOS"
+  },
+  {
+    "codigo": "1040403",
+    "nome": "CONSULTORIA DE INOVAÇÃO ABERTA"
+  },
+  {
+    "codigo": "1040404",
+    "nome": "SERVIÇOS ENGENHARIA TRAFEGO"
+  },
+  {
+    "codigo": "1050102",
+    "nome": "CUSTAS JUDICIAIS PROCESSUAIS"
+  },
+  {
+    "codigo": "1060101",
+    "nome": "SERVIÇOS DE ARQUITETURA"
+  },
+  {
+    "codigo": "1060105",
+    "nome": "OUTROS SERVIÇOS DE TERCEIROS PJ"
+  },
+  {
+    "codigo": "1060106",
+    "nome": "LOCAÇÃO DE IMÓVEIS"
+  },
+  {
+    "codigo": "1060107",
+    "nome": "LOCAÇÃO DE MÁQUINAS E EQUIPAMENTOS"
+  },
+  {
+    "codigo": "1060108",
+    "nome": "LOCAÇÃO BENS MÓVEIS DE OUTRAS NATUREZAS"
+  },
+  {
+    "codigo": "1060109",
+    "nome": "LOCAÇÃO DE VEÍCULOS AUTOMOTORES"
+  },
+  {
+    "codigo": "1060110",
+    "nome": "LOCAÇÃO DE SOFTWARES"
+  },
+  {
+    "codigo": "1060114",
+    "nome": "INDENIZAÇÕES E RESTITUIÇÕES"
+  },
+  {
+    "codigo": "1060117",
+    "nome": "EXPOSIÇÕES, FEIRAS, CONGRESSOS, EVENTOS"
+  },
+  {
+    "codigo": "1060118",
+    "nome": "ESTACIONAMENTOS E PEDÁGIOS"
+  },
+  {
+    "codigo": "1060202",
+    "nome": "TELEFONIA MÓVEL"
+  },
+  {
+    "codigo": "1060203",
+    "nome": "TELEFONIA FIXA"
+  },
+  {
+    "codigo": "1060204",
+    "nome": "ENERGIA ELÉTRICA"
+  },
+  {
+    "codigo": "1060205",
+    "nome": "ÁGUA E ESGOTO"
+  },
+  {
+    "codigo": "1060206",
+    "nome": "CORREIOS E TELÉGRAFOS"
+  },
+  {
+    "codigo": "1060207",
+    "nome": "CONFECÇÃO DE CHAVES, PLACAS E CARIMBOS"
+  },
+  {
+    "codigo": "1060208",
+    "nome": "SEGUROS EM GERAL"
+  },
+  {
+    "codigo": "1060209",
+    "nome": "COMBUSTÍVEIS E LUBRIFICANTES AUTOMOTIVOS"
+  },
+  {
+    "codigo": "1060210",
+    "nome": "INTERNET"
+  },
+  {
+    "codigo": "1060211",
+    "nome": "INDENIZAÇÕES E RESTITUIÇÕES"
+  },
+  {
+    "codigo": "1060213",
+    "nome": "SUPRIMENTO INDIVIDUAL"
+  },
+  {
+    "codigo": "1060214",
+    "nome": "CONTRIBUIÇÃO ASSOCIATIVA"
+  },
+  {
+    "codigo": "1060215",
+    "nome": "PREMIAÇÃO"
+  },
+  {
+    "codigo": "1060216",
+    "nome": "CAUÇÃO ALUGUEL"
+  },
+  {
+    "codigo": "1060217",
+    "nome": "PEÇAS E ACESSORIOS"
+  },
+  {
+    "codigo": "1060218",
+    "nome": "FERRAGENS/MAT. CONSTRUÇÃO"
+  },
+  {
+    "codigo": "1060219",
+    "nome": "QUÍMICOS/TINTAS"
+  },
+  {
+    "codigo": "1060220",
+    "nome": "ELETRICOS"
+  },
+  {
+    "codigo": "1060224",
+    "nome": "ESCRITÓRIO"
+  },
+  {
+    "codigo": "1060225",
+    "nome": "LICENÇA SOFTWARE"
+  },
+  {
+    "codigo": "1060227",
+    "nome": "COPA E COZINHA"
+  },
+  {
+    "codigo": "1060228",
+    "nome": "EPI/FARDAMENTOS"
+  },
+  {
+    "codigo": "1060307",
+    "nome": "GÊNEROS DE ALIMENTAÇÃO"
+  },
+  {
+    "codigo": "1060308",
+    "nome": "EMBALAGENS"
+  },
+  {
+    "codigo": "1060310",
+    "nome": "MATERIAL GRAFICO"
+  },
+  {
+    "codigo": "1060311",
+    "nome": "MATERIAL MANUTENÇÃO BENS IMOVEIS"
+  },
+  {
+    "codigo": "1060312",
+    "nome": "MATERIAL MANUTENÇÃO BENS MOVEIS"
+  },
+  {
+    "codigo": "1060313",
+    "nome": "LICENÇA SOFTWARE"
+  },
+  {
+    "codigo": "1070103",
+    "nome": "MATERIAL BEM OU SERVIÇO DISTRIB GRATUITO"
+  },
+  {
+    "codigo": "1070104",
+    "nome": "MOBILIÁRIO EM GERAL"
+  },
+  {
+    "codigo": "1070106",
+    "nome": "APARELHO DE MEDIÇÃO E ORIENTAÇÃO"
+  },
+  {
+    "codigo": "1070107",
+    "nome": "APARELHO E UTENSÍLIOS DOMÉSTICOS"
+  },
+  {
+    "codigo": "1070108",
+    "nome": "EQUIPAMENTO PARA AUDIO VIDEO E FOTO"
+  },
+  {
+    "codigo": "1070109",
+    "nome": "MÁQUINAS UTENSILIOS E EQUIP DIVERSOS"
+  },
+  {
+    "codigo": "1070110",
+    "nome": "EQUIPAMENTO DE PROCESSAMENTO DE DADOS"
+  },
+  {
+    "codigo": "1070111",
+    "nome": "MAQUINAS, INSTAL E UTENSIL DE ESCRIT"
+  },
+  {
+    "codigo": "1070201",
+    "nome": "MAQUINAS, FERRAMENTAS E UTENS DE OFICINA"
+  },
+  {
+    "codigo": "1070202",
+    "nome": "TAXA DE PREVENÇÃO E EXT. INCÊNDIO"
+  },
+  {
+    "codigo": "1070205",
+    "nome": "COMPUTADORES"
+  },
+  {
+    "codigo": "1070304",
+    "nome": "TAXAS E IMPOSTOS MUNICIPAIS"
+  },
+  {
+    "codigo": "1070305",
+    "nome": "PIS"
+  },
+  {
+    "codigo": "1070306",
+    "nome": "COFINS"
+  },
+  {
+    "codigo": "1070307",
+    "nome": "IRPJ"
+  },
+  {
+    "codigo": "1070401",
+    "nome": "CSLL"
+  },
+  {
+    "codigo": "1070402",
+    "nome": "TAXAS E EMOLUMENTOS DIVERSOS"
+  },
+  {
+    "codigo": "1080101",
+    "nome": "JUROS E MULTAS DE MORA"
+  },
+  {
+    "codigo": "1080102",
+    "nome": "IRRF PF AUTONOMO-  - RETIDO"
+  },
+  {
+    "codigo": "1080103",
+    "nome": "INSS PJ  - RETIDO"
+  },
+  {
+    "codigo": "1080104",
+    "nome": "IOF"
+  },
+  {
+    "codigo": "1080105",
+    "nome": "PERDA NA VENDA DE AÇÕES"
+  },
+  {
+    "codigo": "1080106",
+    "nome": "DESCONTOS CONCEDIDOS"
+  },
+  {
+    "codigo": "1080107",
+    "nome": "TAXA DE CARTÃO"
+  },
+  {
+    "codigo": "1080108",
+    "nome": "VARIAÇÃO CAMBIAL PASSIVA"
+  },
+  {
+    "codigo": "1080109",
+    "nome": "ICMS"
+  },
+  {
+    "codigo": "1080110",
+    "nome": "TAXAS E ENCARGOS DE COMERCIALIZAÇÃO ENER"
+  },
+  {
+    "codigo": "1080111",
+    "nome": "MULTA DETRAN"
+  },
+  {
+    "codigo": "1080112",
+    "nome": "IPTU"
+  },
+  {
+    "codigo": "1080113",
+    "nome": "IOF - FENEARTE"
+  },
+  {
+    "codigo": "1080114",
+    "nome": "JUROS E MULTAS DE MORA FENEARTE"
+  },
+  {
+    "codigo": "1080116",
+    "nome": "TAXAS E IMPOSTOS MUNICIPAIS"
+  },
+  {
+    "codigo": "1080117",
+    "nome": "ISS"
+  },
+  {
+    "codigo": "1080118",
+    "nome": "IRRF SOBRE POUPANÇA E APLICAÇÃO"
+  },
+  {
+    "codigo": "1080119",
+    "nome": "ISS PF AUTONOMO - RETIDO"
+  },
+  {
+    "codigo": "1080200",
+    "nome": "JUROS SOBRE CAPITAL PRÓPRIO"
+  },
+  {
+    "codigo": "1080201",
+    "nome": "TAXAS E LICENÇAS AMBIENTAIS"
+  },
+  {
+    "codigo": "6 milhões",
+    "nome": "DEIE"
+  }
+]

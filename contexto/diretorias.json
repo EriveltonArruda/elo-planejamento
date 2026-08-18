@@ -1,0 +1,42 @@
+[
+  {
+    "sigla": "DEIE",
+    "nome": "Diretoria Executiva de Inovação Econômica"
+  },
+  {
+    "sigla": "DEIFF",
+    "nome": "Diretoria Executiva de Incentivos Fiscais e Financeiros"
+  },
+  {
+    "sigla": "DERDI",
+    "nome": "Diretoria Executiva de Relacionamento e Desenvolvimento Institucional"
+  },
+  {
+    "sigla": "DGI",
+    "nome": "Diretoria-Geral de Infraestrura"
+  },
+  {
+    "sigla": "DGAI",
+    "nome": "Diretoria-Geral de Atração de Investimentos"
+  },
+  {
+    "sigla": "DGFIAP",
+    "nome": "Diretoria-Geral de Fomento, Inovação e Arranjos Produtivos"
+  },
+  {
+    "sigla": "SJ",
+    "nome": "Superintendência Jurídica"
+  },
+  {
+    "sigla": "DGPEC",
+    "nome": "Diretoria-Geral de Promoção da Economia Criativa"
+  },
+  {
+    "sigla": "DGG",
+    "nome": "Diretoria-Geral de Gestão"
+  },
+  {
+    "sigla": "DP",
+    "nome": "Diretoria da Presidência"
+  }
+]

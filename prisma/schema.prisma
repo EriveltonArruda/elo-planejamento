@@ -1,0 +1,323 @@
+// Schema do Planejamento Estratégico-Orçamentário ADEPE (Ciclo 2027–2031)
+//
+// Cadeia de dados confirmada com o cliente:
+//   Organização → Diretoria ─┐
+//                            ├→ OKR (por Diretoria) → KR → API → Item Orçamentário → Natureza de Despesa
+//   Objetivo Estratégico ────┘  (pilar único da organização, compartilhado entre Diretorias)
+//
+// `Organizacao` existe para permitir múltiplas organizações no futuro, mas hoje
+// só há 1 linha seedada (ADEPE) — não há cadastro self-service nem billing.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// ---------------------------------------------------------------------------
+// Organização / identidade
+// ---------------------------------------------------------------------------
+
+model Organizacao {
+  id       String   @id @default(cuid())
+  nome     String
+  slug     String   @unique
+  criadoEm DateTime @default(now()) @map("criado_em")
+
+  diretorias            Diretoria[]
+  usuarios              Usuario[]
+  objetivosEstrategicos ObjetivoEstrategico[]
+  naturezasDespesa      NaturezaDespesa[]
+
+  @@map("organizacoes")
+}
+
+enum Perfil {
+  DIRETORIA
+  PLANEJAMENTO
+  ADMIN
+}
+
+/// Espelha auth.users do Supabase — o id é o mesmo do usuário autenticado.
+model Usuario {
+  id            String   @id
+  organizacaoId String   @map("organizacao_id")
+  diretoriaId   String?  @map("diretoria_id") // nulo para perfis PLANEJAMENTO/ADMIN (enxergam todas as Diretorias)
+  nome          String
+  email         String   @unique
+  perfil        Perfil   @default(DIRETORIA)
+  ativo         Boolean  @default(true)
+  criadoEm      DateTime @default(now()) @map("criado_em")
+
+  organizacao Organizacao @relation(fields: [organizacaoId], references: [id])
+  diretoria   Diretoria?  @relation(fields: [diretoriaId], references: [id])
+
+  apisCriadas        Api[]             @relation("ApiCriadaPor")
+  historicoRegistros HistoricoStatus[]
+
+  @@map("usuarios")
+}
+
+model Diretoria {
+  id            String @id @default(cuid())
+  organizacaoId String @map("organizacao_id")
+  sigla         String
+  nome          String
+
+  organizacao Organizacao @relation(fields: [organizacaoId], references: [id])
+  usuarios    Usuario[]
+  okrs        Okr[]
+  apis        Api[]
+
+  @@unique([organizacaoId, sigla])
+  @@map("diretorias")
+}
+
+// ---------------------------------------------------------------------------
+// Cadeia estratégica
+// ---------------------------------------------------------------------------
+
+/// Pilar estratégico único da organização (não é por Diretoria — confirmado
+/// pelos dados reais: só 3 Objetivos Estratégicos no total, compartilhados
+/// entre várias Diretorias).
+model ObjetivoEstrategico {
+  id            String @id @default(cuid())
+  organizacaoId String @map("organizacao_id")
+  codigo        String // ex.: OE-01
+  titulo        String
+
+  organizacao Organizacao @relation(fields: [organizacaoId], references: [id])
+  okrs        Okr[]
+
+  @@unique([organizacaoId, codigo])
+  @@map("objetivos_estrategicos")
+}
+
+/// Sempre pertence a exatamente 1 Diretoria (confirmado: nenhum OKR é
+/// compartilhado entre Diretorias nos dados reais).
+model Okr {
+  id                    String @id @default(cuid())
+  objetivoEstrategicoId String @map("objetivo_estrategico_id")
+  diretoriaId           String @map("diretoria_id")
+  codigo                String // ex.: OKR-01 (sequencial por Diretoria)
+  titulo                String
+
+  objetivoEstrategico ObjetivoEstrategico @relation(fields: [objetivoEstrategicoId], references: [id])
+  diretoria           Diretoria           @relation(fields: [diretoriaId], references: [id])
+  krs                 Kr[]
+
+  @@map("okrs")
+}
+
+model Kr {
+  id            String  @id @default(cuid())
+  okrId         String  @map("okr_id")
+  codigo        String  @unique // KR-001 ... KR-297, já vem pronto dos dados extraídos
+  titulo        String
+  descricao     String?
+  formula       String?
+  periodicidade String? // dado de origem inconsistente em ~2/3 das linhas — ver README_dados_extraidos.md
+  fonteDados    String? @map("fonte_dados")
+  meta2026      Float?  @map("meta_2026") // nulo em boa parte dos registros extraídos — pendente de validação da ADEPE
+  ativo         Boolean @default(true)
+
+  okr  Okr   @relation(fields: [okrId], references: [id])
+  apis Api[]
+
+  @@map("krs")
+}
+
+// ---------------------------------------------------------------------------
+// Lookup: Natureza de Despesa
+// ---------------------------------------------------------------------------
+
+model NaturezaDespesa {
+  id              String  @id @default(cuid())
+  organizacaoId   String  @map("organizacao_id")
+  codigo          String
+  nome            String
+  /// true para os 28 códigos com nomes conflitantes na planilha original —
+  /// ver contexto/conflitos_natureza_despesa.json. Fica visível para a área
+  /// técnica revisar; não bloqueia o uso.
+  pendenteRevisao Boolean @default(false) @map("pendente_revisao")
+
+  organizacao Organizacao        @relation(fields: [organizacaoId], references: [id])
+  itens       ItemOrcamentario[]
+
+  @@unique([organizacaoId, codigo])
+  @@map("naturezas_despesa")
+}
+
+// ---------------------------------------------------------------------------
+// API (Ação / Projeto / Iniciativa) e Itens Orçamentários
+// ---------------------------------------------------------------------------
+
+enum TipoApi {
+  ACAO
+  PROJETO
+  INICIATIVA
+}
+
+enum SituacaoApi {
+  NOVA
+  EM_ANDAMENTO
+  CONTINUIDADE
+  ENCERRAMENTO
+}
+
+enum PrioridadeApi {
+  ESSENCIAL
+  ALTA
+  MEDIA
+  BAIXA
+}
+
+/// Estados do workflow (documento funcional, seção 6).
+enum StatusApi {
+  EM_ELABORACAO
+  REVISAO_INTERNA
+  ENVIADO
+  EM_ANALISE
+  AJUSTE_SOLICITADO
+  VALIDADO
+}
+
+model Api {
+  id     String @id @default(cuid())
+  codigo String @unique // gerado: [SIGLA-DIRETORIA]-API-### (ex.: DEIE-API-001)
+
+  krId        String @map("kr_id")
+  diretoriaId String @map("diretoria_id") // denormalizado a partir do KR — consultas e checagem de acesso mais simples
+
+  // Bloco Identificação
+  gerenciaUnidade String? @map("gerencia_unidade")
+  responsavel     String?
+  titulo          String
+
+  // Bloco Classificação
+  tipo       TipoApi
+  situacao   SituacaoApi   @default(NOVA)
+  prioridade PrioridadeApi
+
+  // Bloco Problema e entrega
+  problema            String
+  oQueSeraFeito       String  @map("o_que_sera_feito")
+  entregaConcreta     String  @map("entrega_concreta")
+  comoContribuiParaKr String? @map("como_contribui_para_kr")
+
+  // Bloco Monitoramento
+  unidadeMedida  String? @map("unidade_medida")
+  metaFisica2027 Float?  @map("meta_fisica_2027")
+  beneficiarios  String?
+  local          String?
+  prazo          String?
+
+  // Bloco Complementos
+  dependencias              String?
+  consequenciaNaoRealizacao String? @map("consequencia_nao_realizacao")
+  observacoes               String?
+
+  status       StatusApi @default(EM_ELABORACAO)
+  criadoPorId  String    @map("criado_por_id")
+  criadoEm     DateTime  @default(now()) @map("criado_em")
+  atualizadoEm DateTime  @updatedAt @map("atualizado_em")
+
+  kr        Kr        @relation(fields: [krId], references: [id])
+  diretoria Diretoria @relation(fields: [diretoriaId], references: [id])
+  criadoPor Usuario   @relation("ApiCriadaPor", fields: [criadoPorId], references: [id])
+
+  itens     ItemOrcamentario[]
+  historico HistoricoStatus[]
+
+  @@index([diretoriaId])
+  @@map("apis")
+}
+
+enum CategoriaNecessidade {
+  SERVICOS_TERCEIROS
+  MATERIAL_CONSUMO
+  BENS_EQUIPAMENTOS
+  OBRAS_INSTALACOES
+  TECNOLOGIA
+  CAPACITACAO_EVENTOS
+  VIAGENS_DIARIAS
+  PESSOAL
+  TRIBUTOS_ENCARGOS
+  SEM_IMPACTO_ORCAMENTARIO
+  OUTROS
+}
+
+enum StatusTecnico {
+  NAO_INICIADO
+  EM_ANALISE
+  AJUSTE_SOLICITADO
+  VALIDADO
+}
+
+model ItemOrcamentario {
+  id    String @id @default(cuid())
+  apiId String @map("api_id")
+
+  // Preenchido pela Diretoria
+  categoria      CategoriaNecessidade
+  necessidade    String // "o que precisa ser comprado/contratado"
+  justificativa  String?
+  quantidade2027 Float                @map("quantidade_2027")
+  unidade        String?
+  valorUnitario  Float                @map("valor_unitario")
+  numOcorrencias Float                @default(1) @map("num_ocorrencias")
+
+  // Calculado no servidor (R05/R06 do modelo funcional)
+  custoPrevisto2027 Float @map("custo_previsto_2027") // quantidade × valor unitário × ocorrências
+  estimativa2028    Float @default(0) @map("estimativa_2028")
+  estimativa2029    Float @default(0) @map("estimativa_2029")
+  estimativa2030    Float @default(0) @map("estimativa_2030")
+  estimativa2031    Float @default(0) @map("estimativa_2031")
+  total20272031     Float @map("total_2027_2031") // soma dos 5 exercícios
+
+  // Preenchido pela área técnica (Planejamento) — não bloqueia envio inicial
+  naturezaDespesaId String?       @map("natureza_despesa_id")
+  centroResultado   String?       @map("centro_resultado")
+  conta             String?
+  fonte             String?
+  statusTecnico     StatusTecnico @default(NAO_INICIADO) @map("status_tecnico")
+  observacaoTecnica String?       @map("observacao_tecnica")
+
+  criadoEm     DateTime @default(now()) @map("criado_em")
+  atualizadoEm DateTime @updatedAt @map("atualizado_em")
+
+  api             Api              @relation(fields: [apiId], references: [id])
+  naturezaDespesa NaturezaDespesa? @relation(fields: [naturezaDespesaId], references: [id])
+
+  @@index([apiId])
+  @@map("itens_orcamentarios")
+}
+
+// ---------------------------------------------------------------------------
+// Auditoria (R10 do modelo funcional)
+// ---------------------------------------------------------------------------
+
+enum TipoEntidadeHistorico {
+  API
+  ITEM
+}
+
+model HistoricoStatus {
+  id             String                @id @default(cuid())
+  entidadeTipo   TipoEntidadeHistorico @map("entidade_tipo")
+  apiId          String?               @map("api_id") // preenchido quando entidadeTipo = API
+  statusAnterior String?               @map("status_anterior")
+  statusNovo     String                @map("status_novo")
+  usuarioId      String                @map("usuario_id")
+  data           DateTime              @default(now())
+  observacao     String?
+
+  api     Api?    @relation(fields: [apiId], references: [id])
+  usuario Usuario @relation(fields: [usuarioId], references: [id])
+
+  @@map("historico_status")
+}

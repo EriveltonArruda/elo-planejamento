@@ -1,0 +1,201 @@
+[
+  {
+    "codigo": "1020307",
+    "variacoes": [
+      "SERVIÇOS PARA VIAGEM",
+      "DIÁRIAS NO EXTERIOR"
+    ]
+  },
+  {
+    "codigo": "1020601",
+    "variacoes": [
+      "IMPLANTAÇÃO DE LOTEAMENTOS INDUSTRIAIS",
+      "MERCADORIA CAPE RECIFE"
+    ]
+  },
+  {
+    "codigo": "1030109",
+    "variacoes": [
+      "SERVIÇO DE LIMPEZA E MANUTENÇÃO DO EVENT",
+      "SERVIÇO E LOCAÇÃO PARA MONTAGEM DE ESTRU"
+    ]
+  },
+  {
+    "codigo": "1030150",
+    "variacoes": [
+      "APRESENTAÇÃO CULTURA",
+      "SERVIÇO DE CONSULTORIA DE PRATICAS SUSTE"
+    ]
+  },
+  {
+    "codigo": "1040101",
+    "variacoes": [
+      "JETON",
+      "SERVIÇO DE CONSULTORIA CURADORIA"
+    ]
+  },
+  {
+    "codigo": "1040102",
+    "variacoes": [
+      "SERVIÇO DE SONORIZAÇÃO",
+      "CURADORIA"
+    ]
+  },
+  {
+    "codigo": "1040202",
+    "variacoes": [
+      "SERVIÇO ASSESSORIA PROJETOS ESPECIAIS",
+      "CURSOS E TREINAMENTOS PF",
+      "CURSO E TREINAMENTO PF"
+    ]
+  },
+  {
+    "codigo": "1040301",
+    "variacoes": [
+      "SERVIÇO DE BILHETERIA",
+      "SERVIÇOS TÉCNICOS PROFISSIONAIS",
+      "SERVIÇOS TÉNICOS PROFISSIONAIS"
+    ]
+  },
+  {
+    "codigo": "1040320",
+    "variacoes": [
+      "CURSOS E TREINAMENTOS PJ",
+      "CURSO E TREINAMENTO PJ"
+    ]
+  },
+  {
+    "codigo": "1040322",
+    "variacoes": [
+      "BUFFET",
+      "ASSINATURAS E PERIÓDICOS"
+    ]
+  },
+  {
+    "codigo": "1050102",
+    "variacoes": [
+      "CUSTAS JUDICIAIS PROCESSUAIS",
+      "SERVIÇO DE DIGITAÇÃO E ARMAZ."
+    ]
+  },
+  {
+    "codigo": "1060204",
+    "variacoes": [
+      "ELÉTRICOS",
+      "ENERGIA ELÉTRICA"
+    ]
+  },
+  {
+    "codigo": "1060225",
+    "variacoes": [
+      "LICENÇA SOFTWARE",
+      "INFORMÁTICA"
+    ]
+  },
+  {
+    "codigo": "1070202",
+    "variacoes": [
+      "TAXA DE PREVENÇÃO E EXT. INCÊNDIO",
+      "EQUIP E UTENSILIOS HIDRAULICO E ELETRICO"
+    ]
+  },
+  {
+    "codigo": "1070402",
+    "variacoes": [
+      "TAXAS E EMOLUMENTOS DIVERSOS",
+      "PIS/COFINS/CSLL - PCC - RETIDO"
+    ]
+  },
+  {
+    "codigo": "1080101",
+    "variacoes": [
+      "JUROS E MULTAS DE MORA",
+      "IRRF PJ- RETIDO"
+    ]
+  },
+  {
+    "codigo": "1080102",
+    "variacoes": [
+      "TARIFA BANCÁRIA",
+      "IRRF PF AUTONOMO-  - RETIDO"
+    ]
+  },
+  {
+    "codigo": "1080103",
+    "variacoes": [
+      "INSS PJ  - RETIDO",
+      "JUROS PASSIVOS"
+    ]
+  },
+  {
+    "codigo": "1080105",
+    "variacoes": [
+      "IRRF FOLHA",
+      "PERDA NA VENDA DE AÇÕES"
+    ]
+  },
+  {
+    "codigo": "1080108",
+    "variacoes": [
+      "VARIAÇÃO CAMBIAL PASSIVA",
+      "TAXA DE PREVENÇÃO E EXT. INCÊNDIO"
+    ]
+  },
+  {
+    "codigo": "1080109",
+    "variacoes": [
+      "ATUALIZAÇÃO MONETÁRIA (RESTITUIÇÃO A CLI",
+      "ICMS"
+    ]
+  },
+  {
+    "codigo": "1080110",
+    "variacoes": [
+      "TAXAS E ENCARGOS DE COMERCIALIZAÇÃO ENERGIA",
+      "TAXAS E ENCARGOS DE COMERCIALIZAÇÃO ENER",
+      "IPVA"
+    ]
+  },
+  {
+    "codigo": "1080111",
+    "variacoes": [
+      "TAXA DE CARTÃO - FENEARTE",
+      "MULTA DETRAN"
+    ]
+  },
+  {
+    "codigo": "1080112",
+    "variacoes": [
+      "TARIFA BANCÁRIA - FENEARTE",
+      "IPTU"
+    ]
+  },
+  {
+    "codigo": "1080116",
+    "variacoes": [
+      "TAXAS E IMPOSTOS MUNICIPAIS",
+      "DEVOLUÇÃO DE RENDIMENTO DE POUPANÇA S/ C"
+    ]
+  },
+  {
+    "codigo": "1080117",
+    "variacoes": [
+      "ISS",
+      "DEVOLUÇÃO DE ATUALIZAÇÃO MONETÁRIA"
+    ]
+  },
+  {
+    "codigo": "1080118",
+    "variacoes": [
+      "IRRF SOBRE POUPANÇA E APLICAÇÃO",
+      "ISS PJ - RETIDO"
+    ]
+  },
+  {
+    "codigo": "1080119",
+    "variacoes": [
+      "ISS PF AUTONOMO - RETIDO",
+      "DOAÇÃO DE IRPJ"
+    ]
+  }
+]

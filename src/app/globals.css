@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/*
+ * Paleta e tokens visuais — extraídos de contexto/adepe-planejamento-prototipo.jsx
+ * (objeto `T`), aprovado pelo cliente. Não alterar valores sem confirmar com o cliente.
+ * Tema único (claro) — o protótipo não define modo escuro.
+ */
+@theme {
+  --color-bg: #eef2f0;
+  --color-surface: #ffffff;
+  --color-ink: #152b2a;
+  --color-muted: #5c716c;
+  --color-border: #dce5e0;
+
+  --color-primary: #0e4b4f;
+  --color-primary-dark: #0a3739;
+  --color-accent: #c98a2b;
+  --color-accent-2: #b96a22;
+  --color-success: #2f7d5b;
+
+  /* tons de apoio usados em badges/pills (derivados do protótipo) */
+  --color-success-bg: #e4f2ea;
+  --color-warning-bg: #fcefdd;
+  --color-warning-border: #f0ddb8;
+  --color-warning-panel: #fcf6ec;
+  --color-chip-bg: #e7eeec;
+  --color-chip-gold-bg: #f1ebdd;
+  --color-neutral-tag-bg: #eef2f0;
+  --color-input-bg: #fbfcfb;
+  --color-placeholder: #9aaca6;
+
+  --font-serif: var(--font-fraunces);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-ibm-plex-mono);
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+::placeholder {
+  color: var(--color-placeholder);
+}
